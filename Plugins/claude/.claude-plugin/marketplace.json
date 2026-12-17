@@ -1,0 +1,7 @@
+{
+  "name": "tokenspeed",
+  "owner": { "name": "TokenSpeed" },
+  "plugins": [
+    { "name": "tokenspeed", "source": "./tokenspeed", "description": "Shows Claude Code's live output speed in the TokenSpeed menu bar app" }
+  ]
+}
