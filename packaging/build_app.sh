@@ -25,6 +25,7 @@ mv "$WORK/stamped" "$BINARY"
 chmod +x "$BINARY"
 
 cp -R "$ROOT/Plugins" "$APP/Contents/Resources/Plugins"
+cp "$ROOT/LICENSE" "$APP/Contents/Resources/LICENSE.txt"
 
 xcrun --sdk macosx swift "$ROOT/packaging/make_icon.swift" "$WORK/icon.png"
 mkdir "$WORK/AppIcon.iconset"
