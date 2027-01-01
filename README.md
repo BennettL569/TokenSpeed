@@ -76,3 +76,7 @@ packaging/build_app.sh                        # 生成 dist/TokenSpeed.app
 `CLAUDE_CONFIG_DIR`、`CODEX_HOME`、`KIMI_CODE_HOME`、`DSH_HOME`、`XDG_CONFIG_HOME`、`XDG_DATA_HOME`、`TOKENSPEED_HOME` 可以把各个目录指到别处，用来隔离测试。
 
 背景、实测数据和各厂商条款见 [PLAN.md](PLAN.md)。
+
+## 许可证
+
+本项目采用 [GPL-3.0](LICENSE) 许可证。
